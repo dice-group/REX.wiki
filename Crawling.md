@@ -1,5 +1,3 @@
-# Crawler
-
 In order to retrieve a set of pages we use [Crawler4J](http://code.google.com/p/crawler4j/).
 
 You can find an instantiation for a crawler [here](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/crawler/URLCrawlerController.java).
@@ -40,6 +38,6 @@ public static void main(String[] args) throws Exception {
 	}
 ```
 
-To store the data we use a [Lucene 4.X](http://lucene.apache.org/) index, see [https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/crawler/CrawlIndex.java](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/crawler/CrawlIndex.java)#
+To store the data we use a [Lucene 4.X](http://lucene.apache.org/) index, see [CrawlIndex.java](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/crawler/CrawlIndex.java)#
 
 A sample index can be downloaded from [here](https://github.com/AKSW/REX/blob/master/imdb-title-index.7z).
