@@ -19,8 +19,6 @@ For your convenience, we also provide an overview of the licences of all REX dep
 		</dependency>
                         Apache License, Version 2.0
 
-
-		
 		<dependency>
 			<groupId>jdom</groupId>
 			<artifactId>jdom</artifactId>
