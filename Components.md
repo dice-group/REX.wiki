@@ -1,6 +1,6 @@
 Below you can find information about the main components of REX:
 
-* [Crawler](https://github.com/AKSW/REX/wiki/Crawler)
+* [Crawler](https://github.com/AKSW/REX/wiki/Crawling)
 * [ExampleGenerator](https://github.com/AKSW/REX/wiki/ExampleGenerator) 
 * [XPathLearner](https://github.com/AKSW/REX/wiki/XPathLearner)
 * [DomainIdentifier](https://github.com/AKSW/REX/wiki/DomainIdentifier) 
