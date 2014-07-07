@@ -1,6 +1,6 @@
 ### REX is available under MIT licence. 
 
-Following are the licencing for all REX dependencies. 
+For your convenience, we also provide an overview of the licences of all REX dependencies. 
 
 
 !-- MongoDb Driver -->
