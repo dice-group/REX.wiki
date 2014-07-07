@@ -1,6 +1,6 @@
 ### Introduction
-In order to retrieve a set of pages we use [Crawler4J](http://code.google.com/p/crawler4j/). In particular, the crawler listed below crawls the imdb.com domain and seperates movies and actors pages into two different indizes. 
-We decided to have a seperate crawling step before the actual REX pipeline starts in order to minimize the risk of interdependcies.
+In order to retrieve a set of pages we use [Crawler4J](http://code.google.com/p/crawler4j/). In particular, the crawler listed below crawls the [IMDB](http://imdb.com) domain and seperates movies and actors pages into two different indizes. 
+We decided to have a seperate crawling step before the actual REX pipeline starts in order to minimize the risk of interdependencies.
 
 You can find an instantiation for a crawler [here](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/crawler/URLCrawlerController.java).
 
