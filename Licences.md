@@ -1,3 +1,7 @@
+### REX is available under MIT licence. 
+
+Following are the licencing for all REX dependencies. 
+
 <artifactId>maven-javadoc-plugin</artifactId>
 <version>2.9.1</version>
  Licence : Apache License Version 2.0
