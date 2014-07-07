@@ -24,3 +24,4 @@ If you need help or you have questions do not hesitate to write an email to  <a 
 ```
 
 ### Acknowlegements
+This work has been supported by the ESF and the Free State of Saxony and the FP7 project GeoKnow (GA No. 318159).
