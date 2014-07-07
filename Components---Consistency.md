@@ -27,13 +27,13 @@ such that s<sub>1</sub> &ne; s<sub>2</sub> .
 Note that this approach is sound but of course incomplete. 
 
 Although an increasing number of RDF knowledge bases are published, many of those consist primarily of instance data and lack sophisticated schemata. To support the application of the above defined
-rules, we apply the lightweight and efficient schema creation approach of the DL-Learner framework, in particular we check for:
-* object/data property domain (p rdfs:domain dom)
-* object/data property range (p rdfs:range ran)
-* functionality of object/data properties (p a owl:FunctionalProperty)
-* inverse functionality of object properties (p a owl:InverseFunctionalProperty)
-* asymmetry of object properties (p a owl:AsymmetricProperty)
-* irreflexivity of object properties (p a owl:IrreflexiveProperty)
+rules, we apply the lightweight and efficient schema creation approach of the [DL-Learner framework](http://dl-learner.org/Projects/DLLearner), in particular we check for:
+* object/data property domain (:p rdfs:domain :dom)
+* object/data property range (:p rdfs:range :ran)
+* functionality of object/data properties (:p a owl:FunctionalProperty)
+* inverse functionality of object properties (:p a owl:InverseFunctionalProperty)
+* asymmetry of object properties (:p a owl:AsymmetricProperty)
+* irreflexivity of object properties (:p a owl:IrreflexiveProperty)
 * disjointness between classes that subjects/objects of the triples are asserted to and domain/range of the predicate of the triples
 
 ###Code Usage
