@@ -3,13 +3,7 @@
 For your convenience, we also provide an overview of the licences of all REX dependencies. 
 
 
-!-- MongoDb Driver -->
-<dependency>
-<groupId>org.mongodb</groupId>
-<artifactId>mongo-java-driver</artifactId>
-version>2.11.2</version>
-</dependency>
-Apache License v2.0
+
 		<!-- Reading json -->
 		<dependency>
 			<groupId>net.sf.json-lib</groupId>
