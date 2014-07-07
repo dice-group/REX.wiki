@@ -14,7 +14,8 @@ All URIDisambiguation instantiations have to follow the interface below. Especia
 ```java
 public interface URIGenerator {
 	
-	Set<Quadruple<Node, Node, Node, String>> getTriples(Set<ExtractionResult> result, Property p) throws Exception;
+	public Set<ExtractionResult> getExtractionResults(List<Pair<XPathRule, XPathRule>> expressions, URL domain);
+        public List<Pair<XPathRule, XPathRule>> getXPathExpressions(Set<Pair<Resource, Resource>> posExamples, URL Domain)
 }
 ```
 ### Implementation
