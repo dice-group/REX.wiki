@@ -35,3 +35,14 @@ rules, we apply the lightweight and efficient schema creation approach of the DL
 * asymmetry of object properties (p a owl:AsymmetricProperty)
 * irreflexivity of object properties (p a owl:IrreflexiveProperty)
 * disjointness between classes that subjects/objects of the triples are asserted to and domain/range of the predicate of the triples
+
+###Code Usage
+```java
+...
+//the triples generated so far
+Set<Triple> triples = ...
+//instantiate consistency checker
+ConsistencyChecker checker = new ConsistencyCheckerImpl(endpoint)
+//filter out triples that probably lead to inconsistency
+triples = consistency.getConsistentTriples(triples);
+```
