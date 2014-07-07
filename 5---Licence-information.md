@@ -18,15 +18,13 @@ For your convenience, we also provide an overview of the licences of all REX dep
 			<version>1.7.1</version>
 		</dependency>
                         Apache License, Version 2.0
-
 		<dependency>
 			<groupId>jdom</groupId>
 			<artifactId>jdom</artifactId>
 			<version>1.1</version>
 		</dependency>
                         Apache-style open source license
-		
-                               <dependency>
+	       <dependency>
 			<groupId>org.jooq</groupId>
 			<artifactId>joox</artifactId>
 			<version>1.1.0</version>
