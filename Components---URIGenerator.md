@@ -2,7 +2,7 @@
 The URI generation step transforms a pair of strings - extracted by a pair of learned XPATHs - into a triple given a predicate. 
 Furthermore, it outputs a quadruple which is providing provenance information.
 
-In this case, we implemented a URI generation based on <a href="http://aksw.org/Projects/AGDISTIS.html">AGDISTIS - Agnostic Named Entity Disambiguation</a>.AGDISTIS is a state-of-the-art Named Entity Disambiguation tool which is based on string similarities, i.e., 3-gram similarity, breadt-first search in DBpedia and the HITS algorithm to rank candidate entities. More Information can be found in the <a href="http://svn.aksw.org/papers/2014/ISWC_AGDISTIS/public.pdf">paper</a>.
+In this case, we implemented a URI generation based on <a href="http://aksw.org/Projects/AGDISTIS.html">AGDISTIS - Agnostic Named Entity Disambiguation</a>. AGDISTIS is a state-of-the-art Named Entity Disambiguation tool which is based on string similarities, i.e., 3-gram similarity, breadt-first search in DBpedia and the HITS algorithm to rank candidate entities. More Information can be found in the <a href="http://svn.aksw.org/papers/2014/ISWC_AGDISTIS/public.pdf">paper</a>.
 
 
 ### Parameters 
