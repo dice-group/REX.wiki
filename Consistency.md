@@ -34,3 +34,4 @@ rules, we apply the lightweight and efficient schema creation approach of the DL
 * inverse functionality of object properties (p a owl:InverseFunctionalProperty)
 * asymmetry of object properties (p a owl:AsymmetricProperty)
 * irreflexivity of object properties (p a owl:IrreflexiveProperty)
+* disjointness between classes that subjects/objects of the triples are asserted to and domain/range of the predicate of the triples
