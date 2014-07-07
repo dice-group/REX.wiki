@@ -1,6 +1,6 @@
 # Welcome!
 
-This is the documentation page for the REX framework. If you do not know what REX is and does, please refer to <a href="http://aksw.org/projects/REX>this page</a> !
+This is the documentation page for the REX framework. If you do not know what REX is and does, please refer to <a href="http://aksw.org/projects/REX">this page</a> !
 
 1. [Components of REX](https://github.com/AKSW/REX/wiki/Components)
 2. [Installing REX](https://github.com/AKSW/REX/wiki/Installing)
