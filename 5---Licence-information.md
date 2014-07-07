@@ -11,7 +11,7 @@ For your convenience, we also provide an overview of the licences of all REX dep
 			<version>2.4</version>
 			<classifier>jdk15</classifier>
 		</dependency>
-                      MIT
+                      MIT Licence
 		<dependency>
 			<groupId>com.google.code.gson</groupId>
 			<artifactId>gson</artifactId>
