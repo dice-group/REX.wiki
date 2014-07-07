@@ -7,4 +7,4 @@ Below you can find information about the main components of REX:
 * [URIGenerator](https://github.com/AKSW/REX/wiki/URIGenerator)
 * [Consistency](https://github.com/AKSW/REX/wiki/Consistency)
  
-All these components are then used inside the [REXController.java](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/controller/RexController.java)
+All these components are then used inside the [REXController.java](https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/controller/RexController.java). Have a look at the [introduction how to run REX](https://github.com/AKSW/REX/wiki/Run) for more detailed information.
