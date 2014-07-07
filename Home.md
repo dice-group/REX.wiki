@@ -2,10 +2,10 @@
 <img src="http://139.18.2.164/rusbeck/rexArchitecture.png"/>
 This is the documentation page for the REX framework. If you do not know what REX is and does, please refer to <a href="http://aksw.org/projects/REX">this page</a>. If you know what REX is, you might be interested in the following links.
 
-1. [Components of REX](https://github.com/AKSW/REX/wiki/Components)
-2. [Installing REX](https://github.com/AKSW/REX/wiki/Installing)
-3. [Getting the data - Crawling](https://github.com/AKSW/REX/wiki/Crawling)
-4. [Running REX - An example instantiation of REX](https://github.com/AKSW/REX/wiki/Run)
+1. [Components of REX](https://github.com/AKSW/REX/wiki/2---Component-Overview)
+2. [Installing REX](https://github.com/AKSW/REX/wiki/3---Installing)
+3. [Getting the data - Crawling](https://github.com/AKSW/REX/wiki/2.1---Crawling)
+4. [Running REX - An example instantiation of REX](https://github.com/AKSW/REX/wiki/4---Run)
 
 You can find more information here [http://aksw.org/Projects/REX.html](http://aksw.org/Projects/REX.html). If you have any issues, please contact the maintainers listed there.
 
