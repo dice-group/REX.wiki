@@ -9,6 +9,9 @@ This is a HOW-TO for REX - Web-Scale Extension of RDF Knowledge Bases from Templ
 
 You can find more information here [http://aksw.org/Projects/REX.html](http://aksw.org/Projects/REX.html). If you have any issues, please contact the maintainers listed there.
 
+### Support and Feedback
+If you need help or you have questions do not hesitate to write an email to  <a href="mailto:ngonga@informatik.uni-leipzig.de">Axel Ngonga-Ngomo</a>. Or use the issue tracker in the right sidebar.
+
 ### How to cite
 ```Tex
  @InProceedings{ REX,
@@ -19,3 +22,5 @@ You can find more information here [http://aksw.org/Projects/REX.html](http://ak
 	Year = "2014",
 }
 ```
+
+### Acknowlegements
