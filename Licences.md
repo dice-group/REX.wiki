@@ -2,21 +2,6 @@
 
 Following are the licencing for all REX dependencies. 
 
-<!-- Reading xml -->
-<artifactId>maven-javadoc-plugin</artifactId>
-<version>2.9.1</version>
- Licence : Apache License Version 2.0
-													<artifactId>maven-compiler-plugin</artifactId>
-<version>3.1</version>
-Licence : Apache License Version 2.0								
-
-<artifactId>maven-surefire-plugin</artifactId>
-<version>2.8</version>
-Licence : Apache License Version 2.0
-
-<artifactId>servlet-api</artifactId>
-<version>2.5</version>
-Lincence: CDDL
 
 !-- MongoDb Driver -->
 <dependency>
