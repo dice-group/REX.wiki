@@ -19,7 +19,7 @@ The second method generates a a set of ExtractionResults from:
 * _@return_: This method returns a set of ExtractionResult, these instances contain the extracted values of a pair of XPath expressions in a page.
 
 ```java
-public class XPathLearner {
+public interface XPathLearner {
 	
         public Set<ExtractionResult> getExtractionResults(List<Pair<XPathRule, XPathRule>> expressions, URL domain);
         public List<Pair<XPathRule, XPathRule>> getXPathExpressions(Set<Pair<Resource, Resource>> posExamples, URL Domain)
@@ -28,3 +28,5 @@ public class XPathLearner {
 ```
 
 ### Implementation 
+
+An implementation can be found in the <a href="https://github.com/AKSW/REX/blob/master/src/main/java/org/aksw/rex/xpath/XPathLearnerImpl.java">XPathLearnerImpl.java</a>.
