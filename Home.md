@@ -11,7 +11,7 @@ You can find more information here [http://aksw.org/Projects/REX.html](http://ak
 
 ###  Licences
 
-Licences can be found [here](Licences).
+Licences can be found [here](Licence-information).
 
 ### Support and Feedback
 If you need help or you have questions do not hesitate to write an email to  <a href="mailto:buehmann@informatik.uni-leipzig.de">Lorenz B&uuml;hmann</a>. Or use the issue tracker in the right sidebar.
