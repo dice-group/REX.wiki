@@ -6,7 +6,7 @@ This is the documentation page for the REX framework. If you do not know what RE
 2. [Installing REX](https://github.com/AKSW/REX/wiki/3---Installing)
 3. [Getting the data - Crawling](https://github.com/AKSW/REX/wiki/2.1---Crawling)
 4. [Running REX - An example instantiation of REX](https://github.com/AKSW/REX/wiki/4---Run)
-5. [Javadocs](https://github.com/AKSW/REX/wiki/1---Javadocs)
+5. [Javadocs](https://aksw.github.io/REX)
 6. [Source Code](https://github.com/AKSW/REX)
 
 You can find more information here [http://aksw.org/Projects/REX.html](http://aksw.org/Projects/REX.html). If you have any issues, please contact the maintainers listed there.
