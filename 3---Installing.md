@@ -1,5 +1,5 @@
 ## Using Maven Release
-1. Add AKSW Maven repository to pom.xml
+<span>1</span>. Add AKSW Maven repository to pom.xml
 ```xml
 <repository>
   <id>maven.aksw.internal</id>
@@ -7,7 +7,7 @@
   <url>http://maven.aksw.org/archiva/repository/internal</url>
 </repository>
 ```
-2. Add dependency to pom.xml
+ <span>2</span>. Add dependency to pom.xml
 ```xml
 <dependency>
   <groupId>org.aksw</groupId>
