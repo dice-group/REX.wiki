@@ -2,7 +2,7 @@ To run REX have a look at the main controller class [RexController.java](https:/
 
 The example below shows how to extract RDF Triple from the _http://www.imdb.com/title/_ domain for the predicate _http://dbpedia.org/ontology/director_.
 
-### 5 steps to run REX (Linux required)
+### 5 steps to run REX (Linux and Java 1.7 required)
 ```shell:
 git clone https://github.com/AKSW/REX.git
 cd REX
