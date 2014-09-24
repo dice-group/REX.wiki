@@ -1,5 +1,5 @@
 # Welcome!
-<img src="http://139.18.2.164/rusbeck/rexArchitecture.png"/>
+<img src="http://139.18.2.164/rusbeck/rex/rexArchitecture.png"/>
 This is the documentation page for the REX framework. If you do not know what REX is and does, please refer to <a href="http://aksw.org/projects/REX">this page</a>. If you know what REX is, you might be interested in the following links.
 
 1. [Components of REX](https://github.com/AKSW/REX/wiki/2---Component-Overview)
